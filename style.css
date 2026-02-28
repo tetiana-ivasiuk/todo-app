@@ -1,0 +1,84 @@
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6fb;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+}
+
+.completed{
+  text-decoration: line-through;
+  opacity: .6;
+}
+
+.container{
+  background: white;
+  padding: 30px 30px 50px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.title{
+  margin-top: 0;
+  text-align: center;
+}
+
+.task__form{
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.task__form-input{
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  width: 80%;
+}
+
+.task__form-btn{
+  padding: 10px 25px;
+  border: none;
+  background: #4f7cff;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.task__form-btn:hover{
+  background: #3c63d6;
+}
+
+.task__list{
+  list-style: none;
+  padding: 0;
+}
+
+.task__list li{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  background: #f7f8fc;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.task__list button{
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.task__list input[type='checkbox']{
+  cursor: pointer;
+}
